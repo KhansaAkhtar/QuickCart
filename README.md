@@ -15,9 +15,9 @@ QuickCart is a mobile shopping assistant: scan items as you shop, watch a live r
 | What | Link |
 |---|---|
 | Figma design file | https://www.figma.com/design/NI2684SwpCfD9VxSriOVKW |
-| Figma prototype (view-only) | _add the Share → Prototype link here_ |
-| Live app | _add the shared artifact / hosted URL here_ |
-| Demo video (3–5 min) | _add the Google Drive / unlisted YouTube link here_ |
+| Figma prototype (view-only) | _https://www.figma.com/design/NI2684SwpCfD9VxSriOVKW/QuickCart-%E2%80%93-Phase-4-Hi-Fi-Design?node-id=1-4&p=f&t=GlJvuMWWlp5WWXTi-0_ |
+| Live app | _shared artifact / hosted URL_ |
+| Demo video (3–5 min) | _https://drive.google.com/file/d/1oEi_gks1HTtevE31w8Ajo0zy9BJkeZZp/view?usp=drive_link_ |
 
 ---
 
