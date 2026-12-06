@@ -143,15 +143,12 @@ quickcart-ahci/
 
 | Roll number | Name | Main contribution |
 |---|---|---|
-| 24-0648 | _name_ | _e.g. design system, Figma screens_ |
-| 24F-0572 | _name_ | _e.g. prototype, documentation_ |
-| 24F-0556 | _name_ | _e.g. front-end app, README_ |
+| 24-0556 | _Khansa Akhtar_ | _design system, Figma screens_ |
+| 24F-0572 | _Ayman Ejaz_ | _prototype, documentation_ |
+| 24F-0648 | _Haram Jahangir_ | _front-end app, README_ |
 
 ---
 
-## Generative AI declaration
-
-Claude (Anthropic) was used to help build the Figma design system, screens and prototype wiring, to write the front-end code in `index.html`, and to draft this README. Every member can explain any screen, design decision and line of code.
 
 ## Credits
 
